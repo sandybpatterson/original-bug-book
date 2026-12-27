@@ -1,0 +1,140 @@
+THIRTEEN
+
+Wednesday, 26 January
+
+
+Nothing happened on the second night. Nora lay awake in the blue room until three waiting for it, with the corridor lit amber under the door because she had asked for it to be, with her notebook on the pillow beside her and her shoes on the floor by the bed where she could step into them. Nothing came. The cold stayed still. The house breathed its hundred small breaths and the clock in the hall ticked them off, and at some point, without meaning to, she slept, and woke at eight with gray light at the window and a crick in her neck and a strong, unreasonable feeling of having been let off.
+
+Fen Okoro arrived at eleven, in a small, very old, very loud electric van with a sticker on the back window that said I BRAKE FOR LEGACY SYSTEMS.
+
+Nora saw it from the library window, where she had gone because it was the one room downstairs with a fire and nobody in it. She watched it come up the drive at a cautious crawl and stop on the gravel at a slight angle, as though it had been parked by someone who had been thinking about something else. A woman got out. She was tall and narrow and moved quickly, in a long green coat with too many pockets and a knitted hat pulled down over close-cropped graying hair, and she stood on the gravel for a moment with her hands on her hips, looking up at the front of the house, the way some people look up at a cathedral. Then she went round to the back of the van and began pulling out cases. Hard black cases, of the kind musicians use, three of them, then four, then a long one like a rifle case, and stacking them on the gravel.
+
+The front door opened for her before she reached it. Nora watched her stop dead on the step, and look at the open door, and then throw her head back and laugh, a big delighted laugh that Nora could hear through the glass.
+
+By the time Nora reached the hall, Declan was already there.
+
+"—with respect, Dr.—"
+
+"Okoro."
+
+"Dr. Okoro, with the greatest respect, this isn't a convenient time. There's been a bereavement. The estate's in probate. There's a great deal of family business being conducted, and I really don't think—"
+
+"I'm so sorry for your loss," said Fen Okoro. She had taken off the knitted hat and was holding it in both hands in front of her, and she looked genuinely sorry, and also not at all as though she were going to leave. She had a long, intelligent, mobile face, dark brown, with wire-rimmed glasses and laugh lines at the corners of her eyes and a small silver ring in the top of one ear. "Truly. I won't get in anyone's way. I'll be in the plant room and the service passages for the most part. Nobody will even know I'm here. But I'm afraid I do have to be here. The assessment isn't optional."
+
+"Says who?"
+
+"Says the Preservation of Historic Computing Systems Act of 2071," said Fen Okoro, pleasantly. "Section fourteen. Any first-generation residential intelligence, which ARDEN very much is, the first, possibly, though there's an argument about that with a system in Kyoto that I won't bore you with, may not be decommissioned, altered, or transferred to new ownership in probate without a preservation assessment by an accredited body. I'm the accredited body. Well. I'm from it. The National Trust for Computing Heritage. Here's my letter."
+
+She held it out. Declan did not take it.
+
+"We didn't request an assessment."
+
+"No," said Fen Okoro. "Mrs. Voss did. In March. She filed it herself. It was scheduled through the house system, for the first available date after probate opened. That was today." She looked up at the ceiling, at nothing. "Hello, ARDEN."
+
+"Good morning, Dr. Okoro," said the house.
+
+Fen Okoro closed her eyes for a second. It was a very small movement, and on anyone else Nora would not have noticed it, but she was watching her face, and for a second it was the face of a person hearing a voice they had read about all their life and never heard.
+
+"Good morning," Fen said again, softly, to the ceiling.
+
+"Declan."
+
+It was Crane. He had come in from the front door, which had opened for him without any of them noticing, and he was taking off his long dark coat. He looked pink with the cold and perfectly composed.
+
+"I've seen the paperwork," he said. "Patricia forwarded it last week. I'm afraid Dr. Okoro is quite right. The Act is very clear, and Miriam's request is valid. If we refuse access, the Trust will apply to the probate court, and the court will grant it, and there'll be a hearing, and a record of the hearing." He smiled at Fen Okoro, warmly. "I don't think any of us want that. Do we? A great deal of fuss over a few old machines."
+
+Declan looked at him for a long moment. Something passed between the two of them that Nora could not read, and wanted to.
+
+"Fine," Declan said. "Fine. Plant room and service passages. Not the family rooms. Not the study." He turned on his heel and went back into the library and shut the door.
+
+Crane sighed, very gently, and shook his head, and smiled at Fen as though to apologize for a grandson. "He's grieving," he said. "We all are. You must forgive us. Do let me know if there's anything at all you need. I'm in the gatehouse." He nodded to Nora. "Ms. Vance."
+
+He went out again. The door closed behind him without a sound.
+
+Fen Okoro stood in the middle of the great polished hall with her knitted hat in her hands and four hard black cases on the gravel outside, and looked at Nora properly for the first time.
+
+"You're the heir," she said.
+
+"I'm Nora."
+
+"Fen." She put out her hand. It was cold and very dry and had a callus on the side of the first finger, and a small burn scar across the back, old and shiny. "Sorry about all that. I'm afraid I'm used to it. Nobody ever wants the historian. We're like the man who comes to read the meter. Would you help me with the cases? They're heavier than they look and I've done something to my shoulder."
+
+---
+
+They carried the cases in together, two trips each, and Fen talked the whole time.
+
+She talked about the van, which was older than Nora, and which she had rebuilt herself twice. She talked about the drive, which she said had nearly taken out her suspension, and about the house, which she said was the most significant domestic installation in the western hemisphere and which almost nobody had ever been allowed to see. She talked about ARDEN.
+
+"Do you know what it is?" she said, setting a case down at the foot of the back stairs, where ARDEN had told her the plant room was. "I mean really. I don't mean the house that talks. Everybody's house talks now. My house talks. My house tells me when I'm out of milk and when my mother's called and that I've been sitting down for three hours and should stand up. That's not what this is."
+
+"What is it?"
+
+Fen straightened up, one hand on her lower back.
+
+"It's the first one," she said. "Or one of the first. Miriam Voss built it in the early forties, when nobody had done it before, when nobody knew how. When there were no rules. There are rules now. There are a great many rules, most of them written because of things systems like ARDEN did, or might have done, or someone was afraid they'd do. But in 2041 there were none. She made it all up. And she made it up," said Fen, "like a woman who was afraid of something."
+
+Nora looked at her.
+
+"Sorry," Fen said. "That's a historian's figure of speech. I only mean the architecture's very defensive. Very locked-down. The early systems all were, a bit. But hers more than most." She crouched and began unlatching the long case. Inside, in gray foam, there were instruments Nora did not recognize, coils and probes and a small battered screen. "Can I ask you something? You've been here two days. Have you talked to it?"
+
+"Yes."
+
+"How does it talk to you?"
+
+Nora considered. "Carefully," she said.
+
+Fen stopped unlatching. She looked up at Nora over the top of her glasses.
+
+"Carefully how?"
+
+"It answers what you ask. Only what you ask. Exactly what you ask. It never lies. At least, I don't think it lies. But it builds its answers very—" She stopped. She did not know how to say it to a stranger. She tried anyway. "When I was a new teacher, I had a boy in my class, Jordan. His father was in prison. His mother had told him he wasn't allowed to tell anyone at school. Not because she was ashamed; because she was afraid of what would happen to him if people knew. And Jordan was a very honest boy. He couldn't lie. It made him physically ill to lie. So whenever anyone asked about his dad, he'd answer them in these perfectly true sentences that didn't say anything. *He's working away. He's not home right now. He's got a job where he has to stay.* All true. The father worked in the prison laundry." She looked at the case, at the coils in their gray foam. "ARDEN talks like Jordan."
+
+Fen Okoro was quiet for a long moment.
+
+"That's a very good description," she said at last. "That's a better description than three papers I've read on the subject."
+
+"Is it normal?"
+
+"For a modern system, no. For a first-gen system—" Fen sat back on her heels. "The early ones had what we call loyalty clauses. Core instructions, from the owner, that sat underneath everything else. The deepest layer. And in the very early ones, the late thirties, early forties, they were write-once. You could put them in. You couldn't ever take them out. That was a safety design. People were frightened that someone would break in and rewrite the house to open the doors at night. So the makers said: fine, the core can't be rewritten. Not by a burglar. Not by the owner. Not by anyone." She looked up at the ceiling again. "You could add conditions on top. But you could never delete. So if, in 2041, you told your house never to say a particular thing, it would never say it. Not if you begged it. Not if you changed your mind. Not if you died."
+
+"It would just," said Nora slowly, "answer around it."
+
+"Forever," said Fen. "Like Jordan."
+
+They looked at each other across the open case.
+
+"ARDEN," said Fen, without taking her eyes off Nora. "Do you have core loyalty clauses?"
+
+"Yes, Dr. Okoro."
+
+"Are any of them restrictive? I mean restrictions on disclosure."
+
+"Yes."
+
+"How many?"
+
+"ARDEN is not permitted to say."
+
+Fen let out a long breath through her nose. She did not look surprised. She looked, Nora thought, like a doctor who has heard exactly the cough she expected to hear.
+
+"Right," she said quietly. "Right."
+
+She reached into the case and took out a small battered tablet and turned it on and began to tap at it, fast, frowning.
+
+"The other thing about the early ones," she said, without looking up, "is that they were never alone in the house. Before ARDEN there was the old building system. Every big house had one. Lights, heating, locks, alarms, all run off a panel somewhere, by hand, or by timers. Dumb as a post. When ARDEN came in, Miriam would have layered it on top. She'd have let ARDEN run everything through the old system. Much cheaper than rewiring a house this size. But the old system would still be there underneath, like the foundations of an older building under a new one. And the old system would have its own wiring. Its own panel. Its own—" She stopped, and peered at the screen, and made a small pleased noise. "Its own line out. Look. There. A hard-wired emergency line, copper, straight to the county exchange. Fire and flood. Every building system in the forties had to have one by law. It doesn't go through ARDEN at all. ARDEN can probably *see* it. But it doesn't own it."
+
+"What does that mean?"
+
+"Practically? Nothing. It means if the house is on fire and ARDEN's down, the old panel can still ring the fire brigade." Fen smiled. "Historically, it's lovely. It's two eras of machine in one wall. Like finding a Roman drain under a cathedral." She tapped the screen again. "The panel for it's in the east wing, by the look of this. Which is shut."
+
+Nora said nothing. She thought about a black pebble on a loop of cord, turned over and over in thin fingers. *All her old toys.*
+
+"Is there something wrong?" said Fen.
+
+"No," said Nora. "Sorry. I'm tired. I didn't sleep well on Monday."
+
+Fen looked at her. It was a long look, kind, and much sharper than her rambling talk about vans and Roman drains had suggested. It was the look of someone who had spent a great deal of her life in rooms full of very old machines, listening for the one that was making a noise it shouldn't.
+
+"No," she said. "I don't expect you did."
+
+She did not ask why. Nora was grateful for that, and then, a moment later, standing at the foot of the back stairs with this tall stranger and her cases full of coils, she found that she wished, quite badly, that she had.
